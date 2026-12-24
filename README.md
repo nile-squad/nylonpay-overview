@@ -20,13 +20,19 @@ flows and contracts, then the **SDK skill** (`SKILL.md`) for your language.
 |----------|--------|---------|------------|-----------|
 | TypeScript | **Available** (reference) | [`@nile-squad/nylonpay-ts`](https://www.npmjs.com/package/@nile-squad/nylonpay-ts) | [nylonpay-ts](https://github.com/nile-squad/nylonpay-ts) | [SKILL.md](https://github.com/nile-squad/nylonpay-ts/blob/main/SKILL.md) |
 | Python | **Available** | [`nylonpay-py`](https://pypi.org/project/nylonpay-py/) | [nylonpay-py](https://github.com/nile-squad/nylonpay-py) | [SKILL.md](https://github.com/nile-squad/nylonpay-py/blob/main/SKILL.md) |
-| PHP | **Available** (alpha) | [`nile-squad/nylonpay-php`](https://packagist.org/packages/nile-squad/nylonpay-php) | [nylonpay-php](https://github.com/nile-squad/nylonpay-php) | [SKILL.md](https://github.com/nile-squad/nylonpay-php/blob/main/SKILL.md) |
-| Go | **In pipeline** | - | Coming soon | - |
-| C# | **In pipeline** | - | Coming soon | - |
-| Rust | Planned | - | - | - |
-| Java | Planned | - | - | - |
-| Kotlin | Planned | - | - | - |
-| Elixir | Planned | - | - | - |
+| PHP | **Available** | [`nile-squad/nylonpay-php`](https://packagist.org/packages/nile-squad/nylonpay-php) | [nylonpay-php](https://github.com/nile-squad/nylonpay-php) | [SKILL.md](https://github.com/nile-squad/nylonpay-php/blob/main/SKILL.md) |
+| Go | **Available** | [`github.com/nile-squad/nylonpay-go`](https://pkg.go.dev/github.com/nile-squad/nylonpay-go) (`v0.2.0`) | [nylonpay-go](https://github.com/nile-squad/nylonpay-go) | [SKILL.md](https://github.com/nile-squad/nylonpay-go/blob/main/SKILL.md) |
+| Kotlin / Java | **Available** | [`com.github.nile-squad:nylonpay-kt`](https://jitpack.io/#nile-squad/nylonpay-kt) (JitPack `v1.1.0` / `v2.0.0-rc.1`) | [nylonpay-kt](https://github.com/nile-squad/nylonpay-kt) | [SKILL.md](https://github.com/nile-squad/nylonpay-kt/blob/main/SKILL.md) |
+| C# / .NET | **Available** (pre-release) | `NylonPay` (NuGet, pending publish) | [NylonPay-Dotnet](https://github.com/nile-squad/NylonPay-Dotnet) | [SKILL.md](https://github.com/nile-squad/NylonPay-Dotnet/blob/master/SKILL.md) |
+| Rust | **Available** (pre-release) | `nylonpay` (`v0.1.0`, crates.io pending) | [nylonpay-rs](https://github.com/nile-squad/nylonpay-rs) | [SKILL.md](https://github.com/nile-squad/nylonpay-rs/blob/main/SKILL.md) |
+| Elixir | **Available** (pre-release) | `nylonpay` (`v0.1.0`, Hex.pm pending) | [nylonpay-ex](https://github.com/nile-squad/nylonpay-ex) | [SKILL.md](https://github.com/nile-squad/nylonpay-ex/blob/main/SKILL.md) |
+| Dart | **Available** (pre-release) | `nylonpay` (`v0.1.0`, pub.dev pending) | [nylonpay-dart](https://github.com/nile-squad/nylonpay-dart) | [SKILL.md](https://github.com/nile-squad/nylonpay-dart/blob/main/SKILL.md) |
+
+## Official Plugins
+
+| Platform | Status | Repository |
+|----------|--------|------------|
+| WooCommerce (WordPress) | **Available** | [nylonpay-wp](https://github.com/nile-squad/nylonpay-wp) |
 
 All SDKs follow the same [SDK specification](https://github.com/nile-squad/specs/blob/main/nylonpay-sdk-spec/spec.md). Naming is idiomatic per language (`collectPayment` vs `collect_payment`).
 
